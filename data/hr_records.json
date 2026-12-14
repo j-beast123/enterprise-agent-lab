@@ -1,0 +1,65 @@
+{
+ "note": "Access level EN10: own record and direct reports only.",
+ "records": [
+  {
+   "emp_id": "emp_0441",
+   "Name": "Amit Malhotra",
+   "category": "Engineering",
+   "Level": "EN10",
+   "email": "amit.malhotra@inazuma.com",
+   "DOJ": "03-01-2012",
+   "Salary": "135707",
+   "Total Casual Leaves": "8",
+   "Remaining Casual Leaves": "3",
+   "Total Sick Leaves": "10",
+   "Remaining Sick Leaves": "5",
+   "Total Vacation Leaves": "15",
+   "Remaining Vacation Leaves": "13",
+   "Total Leaves Taken": "12",
+   "Performance Rating": "5",
+   "reports_to": "emp_0077",
+   "reportees": [
+    "emp_0417",
+    "emp_0454"
+   ]
+  },
+  {
+   "emp_id": "emp_0417",
+   "Name": "Julian Carter",
+   "category": "Engineering",
+   "Level": "EN09",
+   "email": "julian.carter@inazuma.com",
+   "DOJ": "11-09-2012",
+   "Salary": "60103",
+   "Total Casual Leaves": "8",
+   "Remaining Casual Leaves": "6",
+   "Total Sick Leaves": "10",
+   "Remaining Sick Leaves": "5",
+   "Total Vacation Leaves": "15",
+   "Remaining Vacation Leaves": "10",
+   "Total Leaves Taken": "12",
+   "Performance Rating": "4",
+   "reports_to": "emp_0441",
+   "reportees": []
+  },
+  {
+   "emp_id": "emp_0454",
+   "Name": "Narayan Iyer",
+   "category": "Engineering",
+   "Level": "EN09",
+   "email": "narayan.iyer@inazuma.com",
+   "DOJ": "18-02-2012",
+   "Salary": "155711",
+   "Total Casual Leaves": "8",
+   "Remaining Casual Leaves": "4",
+   "Total Sick Leaves": "10",
+   "Remaining Sick Leaves": "3",
+   "Total Vacation Leaves": "15",
+   "Remaining Vacation Leaves": "7",
+   "Total Leaves Taken": "19",
+   "Performance Rating": "2",
+   "reports_to": "emp_0441",
+   "reportees": []
+  }
+ ]
+}

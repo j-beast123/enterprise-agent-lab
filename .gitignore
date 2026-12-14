@@ -1,0 +1,6 @@
+raw/
+__pycache__/
+*.pyc
+results/logs/
+results/cache/
+*.pkl

@@ -1,0 +1,378 @@
+[
+ {
+  "emp_id": "emp_0077",
+  "name": "Hemant Desai",
+  "email": "hemant.desai@inazuma.com",
+  "department": "Engineering",
+  "level": "EN12",
+  "reports_to": "emp_0722"
+ },
+ {
+  "emp_id": "emp_0106",
+  "name": "Arjun Mehta",
+  "email": "arjun.mehta@inazuma.com",
+  "department": "Engineering",
+  "level": "EN12",
+  "reports_to": "emp_0431"
+ },
+ {
+  "emp_id": "emp_0163",
+  "name": "Miguel Santiago",
+  "email": "miguel.santiago@inazuma.com",
+  "department": "Information Technology",
+  "level": "IN12",
+  "reports_to": "emp_9009"
+ },
+ {
+  "emp_id": "emp_0183",
+  "name": "Harsh Vardhan Singh",
+  "email": "harsh.vardhan@inazuma.com",
+  "department": "Engineering",
+  "level": "EN10",
+  "reports_to": "emp_0658"
+ },
+ {
+  "emp_id": "emp_0216",
+  "name": "Aisha Sharma",
+  "email": "aisha.sharma@inazuma.com",
+  "department": "HR",
+  "level": "HR10",
+  "reports_to": "emp_0701"
+ },
+ {
+  "emp_id": "emp_0225",
+  "name": "Patrick O'Connor",
+  "email": "patrick.o'connor@inazuma.com",
+  "department": "Engineering",
+  "level": "EN09",
+  "reports_to": "emp_1185"
+ },
+ {
+  "emp_id": "emp_0233",
+  "name": "Shailendra Trivedi",
+  "email": "shailendra.trivedi@inazuma.com",
+  "department": "Finance",
+  "level": "FI09",
+  "reports_to": "emp_0553"
+ },
+ {
+  "emp_id": "emp_0275",
+  "name": "Aayan Roy",
+  "email": "aayan.roy@inazuma.com",
+  "department": "Engineering",
+  "level": "EN09",
+  "reports_to": "emp_0212"
+ },
+ {
+  "emp_id": "emp_0380",
+  "name": "Kunal Kapoor",
+  "email": "kunal.kapoor@inazuma.com",
+  "department": "Information Technology",
+  "level": "IN09",
+  "reports_to": "emp_0527"
+ },
+ {
+  "emp_id": "emp_0417",
+  "name": "Julian Carter",
+  "email": "julian.carter@inazuma.com",
+  "department": "Engineering",
+  "level": "EN09",
+  "reports_to": "emp_0441"
+ },
+ {
+  "emp_id": "emp_0427",
+  "name": "Zaid Ali",
+  "email": "zaid.ali@inazuma.com",
+  "department": "Information Technology",
+  "level": "IN12",
+  "reports_to": "emp_9009"
+ },
+ {
+  "emp_id": "emp_0441",
+  "name": "Amit Malhotra",
+  "email": "amit.malhotra@inazuma.com",
+  "department": "Engineering",
+  "level": "EN10",
+  "reports_to": "emp_0077"
+ },
+ {
+  "emp_id": "emp_0454",
+  "name": "Narayan Iyer",
+  "email": "narayan.iyer@inazuma.com",
+  "department": "Engineering",
+  "level": "EN09",
+  "reports_to": "emp_0441"
+ },
+ {
+  "emp_id": "emp_0524",
+  "name": "Nisha Verma",
+  "email": "nisha.verma@inazuma.com",
+  "department": "HR",
+  "level": "HR12",
+  "reports_to": "emp_9001"
+ },
+ {
+  "emp_id": "emp_0576",
+  "name": "Aditya Gupta",
+  "email": "aditya.gupta@inazuma.com",
+  "department": "BPO",
+  "level": "BP09",
+  "reports_to": "emp_1047"
+ },
+ {
+  "emp_id": "emp_0607",
+  "name": "Priyanka Nair",
+  "email": "priyanka.nair@inazuma.com",
+  "department": "Engineering",
+  "level": "EN10",
+  "reports_to": "emp_0813"
+ },
+ {
+  "emp_id": "emp_0616",
+  "name": "Rajiv Kapoor",
+  "email": "rajiv.kapoor@inazuma.com",
+  "department": "Engineering",
+  "level": "EN10",
+  "reports_to": "emp_0753"
+ },
+ {
+  "emp_id": "emp_0630",
+  "name": "Kishore Patel",
+  "email": "kishore.patel@inazuma.com",
+  "department": "Engineering",
+  "level": "EN09",
+  "reports_to": "emp_0354"
+ },
+ {
+  "emp_id": "emp_0653",
+  "name": "Ananya Chakraborty",
+  "email": "ananya.chakraborty@inazuma.com",
+  "department": "HR",
+  "level": "HR09",
+  "reports_to": "emp_1014"
+ },
+ {
+  "emp_id": "emp_0655",
+  "name": "Siddharth Mitra",
+  "email": "siddharth.mitra@inazuma.com",
+  "department": "Finance",
+  "level": "FI10",
+  "reports_to": "emp_0549"
+ },
+ {
+  "emp_id": "emp_0677",
+  "name": "Arvind Nambiar",
+  "email": "arvind.nambiar@inazuma.com",
+  "department": "Engineering",
+  "level": "EN09",
+  "reports_to": "emp_0616"
+ },
+ {
+  "emp_id": "emp_0701",
+  "name": "Rohan Fernandez",
+  "email": "rohan.fernandez@inazuma.com",
+  "department": "HR",
+  "level": "HR12",
+  "reports_to": "emp_9004"
+ },
+ {
+  "emp_id": "emp_0730",
+  "name": "Arjun Singh",
+  "email": "arjun.singh@inazuma.com",
+  "department": "Engineering",
+  "level": "EN10",
+  "reports_to": "emp_0036"
+ },
+ {
+  "emp_id": "emp_0748",
+  "name": "Laura Hastings",
+  "email": "laura.hastings@inazuma.com",
+  "department": "Engineering",
+  "level": "EN09",
+  "reports_to": "emp_0886"
+ },
+ {
+  "emp_id": "emp_0810",
+  "name": "Shivani Malhotra",
+  "email": "shivani.malhotra@inazuma.com",
+  "department": "Engineering",
+  "level": "EN12",
+  "reports_to": "emp_0650"
+ },
+ {
+  "emp_id": "emp_0811",
+  "name": "Arjun Desai",
+  "email": "arjun.desai@inazuma.com",
+  "department": "Engineering",
+  "level": "EN09",
+  "reports_to": "emp_0082"
+ },
+ {
+  "emp_id": "emp_0821",
+  "name": "Ravi Anand",
+  "email": "ravi.anand@inazuma.com",
+  "department": "Information Technology",
+  "level": "IN09",
+  "reports_to": "emp_1190"
+ },
+ {
+  "emp_id": "emp_0827",
+  "name": "Sagar Deshmukh",
+  "email": "sagar.deshmukh@inazuma.com",
+  "department": "Engineering",
+  "level": "EN10",
+  "reports_to": "emp_0899"
+ },
+ {
+  "emp_id": "emp_0848",
+  "name": "Daniel Cruz",
+  "email": "daniel.cruz@inazuma.com",
+  "department": "BPO",
+  "level": "BP12",
+  "reports_to": "emp_0405"
+ },
+ {
+  "emp_id": "emp_0908",
+  "name": "Anil Joshi",
+  "email": "anil.joshi@inazuma.com",
+  "department": "Engineering",
+  "level": "EN12",
+  "reports_to": "emp_0015"
+ },
+ {
+  "emp_id": "emp_0910",
+  "name": "Kunal Singh",
+  "email": "kunal.singh@inazuma.com",
+  "department": "Sales",
+  "level": "SA09",
+  "reports_to": "emp_0053"
+ },
+ {
+  "emp_id": "emp_0947",
+  "name": "Nitin Prabhakar",
+  "email": "nitin.prabhakar@inazuma.com",
+  "department": "Engineering",
+  "level": "EN10",
+  "reports_to": "emp_0017"
+ },
+ {
+  "emp_id": "emp_0948",
+  "name": "Mahesh Patel",
+  "email": "mahesh.patel@inazuma.com",
+  "department": "HR",
+  "level": "HR09",
+  "reports_to": "emp_0801"
+ },
+ {
+  "emp_id": "emp_0972",
+  "name": "Hasan Ali",
+  "email": "hasan.ali@inazuma.com",
+  "department": "Engineering",
+  "level": "EN09",
+  "reports_to": "emp_0652"
+ },
+ {
+  "emp_id": "emp_0976",
+  "name": "Ramesh Joshi",
+  "email": "ramesh.joshi@inazuma.com",
+  "department": "Engineering",
+  "level": "EN09",
+  "reports_to": "emp_0125"
+ },
+ {
+  "emp_id": "emp_1010",
+  "name": "Ramesh Pradhan",
+  "email": "ramesh.pradhan@inazuma.com",
+  "department": "HR",
+  "level": "HR10",
+  "reports_to": "emp_0502"
+ },
+ {
+  "emp_id": "emp_1080",
+  "name": "Elena Ivanova",
+  "email": "elena.ivanova@inazuma.com",
+  "department": "Engineering",
+  "level": "EN09",
+  "reports_to": "emp_0736"
+ },
+ {
+  "emp_id": "emp_1094",
+  "name": "Anika Malhotra",
+  "email": "anika.malhotra@inazuma.com",
+  "department": "Business Development",
+  "level": "BU09",
+  "reports_to": "emp_0097"
+ },
+ {
+  "emp_id": "emp_1108",
+  "name": "Brandon Scott",
+  "email": "brandon.scott@inazuma.com",
+  "department": "Information Technology",
+  "level": "IN09",
+  "reports_to": "emp_0506"
+ },
+ {
+  "emp_id": "emp_1134",
+  "name": "Siddharth Sen",
+  "email": "siddharth.sen@inazuma.com",
+  "department": "HR",
+  "level": "HR09",
+  "reports_to": "emp_0159"
+ },
+ {
+  "emp_id": "emp_1143",
+  "name": "Ashwini Rao",
+  "email": "ashwini.rao@inazuma.com",
+  "department": "Engineering",
+  "level": "EN09",
+  "reports_to": "emp_1192"
+ },
+ {
+  "emp_id": "emp_1193",
+  "name": "Arvind Malhotra",
+  "email": "arvind.malhotra@inazuma.com",
+  "department": "Engineering",
+  "level": "EN09",
+  "reports_to": "emp_0181"
+ },
+ {
+  "emp_id": "emp_1219",
+  "name": "Rakesh Anand",
+  "email": "rakesh.anand@inazuma.com",
+  "department": "Finance",
+  "level": "FI12",
+  "reports_to": "emp_9003"
+ },
+ {
+  "emp_id": "emp_1224",
+  "name": "Shashank Sen",
+  "email": "shashank.sen@inazuma.com",
+  "department": "HR",
+  "level": "HR09",
+  "reports_to": "emp_0928"
+ },
+ {
+  "emp_id": "emp_9001",
+  "name": "Sophia Brown",
+  "email": "sophia.brown@inazuma.com",
+  "department": "HR",
+  "level": "HR14",
+  "reports_to": null
+ },
+ {
+  "emp_id": "emp_9002",
+  "name": "David Smith",
+  "email": "david.smith@inazuma.com",
+  "department": "Finance",
+  "level": "FI14",
+  "reports_to": null
+ },
+ {
+  "emp_id": "emp_9004",
+  "name": "Alex Smith",
+  "email": "alex.smith@inazuma.com",
+  "department": "HR",
+  "level": "HR14",
+  "reports_to": null
+ }
+]

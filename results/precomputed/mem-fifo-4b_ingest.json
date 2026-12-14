@@ -1,0 +1,20 @@
+{
+ "llm_calls": 0,
+ "prompt_tokens": 0,
+ "completion_tokens": 0,
+ "parse_errors": 0,
+ "ingest_s": 0.13193464279174805,
+ "ingest_meta": {
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "llm_calls": 0,
+  "latency_s": 0.233,
+  "tool_calls": 0,
+  "steps": 0,
+  "cost_4b_eq": 0,
+  "context_overflows": 0,
+  "by_model": {}
+ },
+ "entries": 19,
+ "memory_tokens": 2988
+}

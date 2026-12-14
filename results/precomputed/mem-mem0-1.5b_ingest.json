@@ -1,0 +1,27 @@
+{
+ "llm_calls": 539,
+ "prompt_tokens": 188290,
+ "completion_tokens": 31262,
+ "parse_errors": 23,
+ "ingest_s": 357.8766841888428,
+ "evicted": 198,
+ "ingest_meta": {
+  "prompt_tokens": 195297,
+  "completion_tokens": 31800,
+  "llm_calls": 539,
+  "latency_s": 357.975,
+  "tool_calls": 0,
+  "steps": 0,
+  "cost_4b_eq": 87432,
+  "context_overflows": 0,
+  "by_model": {
+   "Qwen/Qwen2.5-1.5B-Instruct": {
+    "calls": 539,
+    "prompt_tokens": 195297,
+    "completion_tokens": 31800
+   }
+  }
+ },
+ "entries": 153,
+ "memory_tokens": 2967
+}

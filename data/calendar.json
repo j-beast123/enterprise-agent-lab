@@ -1,0 +1,212 @@
+{
+  "owner_emp_id": "emp_0441",
+  "timezone": "Asia/Kolkata (+05:30)",
+  "events": [
+    {
+      "event_id": "EV-01",
+      "title": "Engineering Daily Standup",
+      "start": "2026-03-16T09:30:00+05:30",
+      "end": "2026-03-16T09:45:00+05:30",
+      "organizer_emp_id": "emp_0441",
+      "attendee_emp_ids": [
+        "emp_0441",
+        "emp_0417",
+        "emp_0454"
+      ],
+      "location": "Teams",
+      "related_project": null,
+      "status": "confirmed"
+    },
+    {
+      "event_id": "EV-02",
+      "title": "1:1 with Narayan Iyer",
+      "start": "2026-03-16T11:00:00+05:30",
+      "end": "2026-03-16T11:30:00+05:30",
+      "organizer_emp_id": "emp_0441",
+      "attendee_emp_ids": [
+        "emp_0441",
+        "emp_0454"
+      ],
+      "location": "Room 4B",
+      "related_project": null,
+      "status": "confirmed"
+    },
+    {
+      "event_id": "EV-03",
+      "title": "Vendor Compliance Weekly",
+      "start": "2026-03-16T16:00:00+05:30",
+      "end": "2026-03-16T16:30:00+05:30",
+      "organizer_emp_id": "emp_1224",
+      "attendee_emp_ids": [
+        "emp_0441",
+        "emp_1224"
+      ],
+      "location": "Teams",
+      "related_project": "PRJ-103",
+      "status": "confirmed"
+    },
+    {
+      "event_id": "EV-04",
+      "title": "Engineering Daily Standup",
+      "start": "2026-03-17T09:30:00+05:30",
+      "end": "2026-03-17T09:45:00+05:30",
+      "organizer_emp_id": "emp_0441",
+      "attendee_emp_ids": [
+        "emp_0441",
+        "emp_0417",
+        "emp_0454"
+      ],
+      "location": "Teams",
+      "related_project": null,
+      "status": "confirmed"
+    },
+    {
+      "event_id": "EV-05",
+      "title": "Hackathon Budget Sync",
+      "start": "2026-03-17T11:00:00+05:30",
+      "end": "2026-03-17T11:45:00+05:30",
+      "organizer_emp_id": "emp_1134",
+      "attendee_emp_ids": [
+        "emp_0441",
+        "emp_1134",
+        "emp_1219"
+      ],
+      "location": "Room 2A",
+      "related_project": "PRJ-102",
+      "status": "confirmed"
+    },
+    {
+      "event_id": "EV-06",
+      "title": "Cybersecurity Roadmap Sync with David Smith",
+      "start": "2026-03-17T15:00:00+05:30",
+      "end": "2026-03-17T16:00:00+05:30",
+      "organizer_emp_id": "emp_9002",
+      "attendee_emp_ids": [
+        "emp_0441",
+        "emp_9002"
+      ],
+      "location": "Board Room",
+      "related_project": "PRJ-106",
+      "status": "confirmed"
+    },
+    {
+      "event_id": "EV-07",
+      "title": "1:1 with Julian Carter",
+      "start": "2026-03-17T15:30:00+05:30",
+      "end": "2026-03-17T16:00:00+05:30",
+      "organizer_emp_id": "emp_0441",
+      "attendee_emp_ids": [
+        "emp_0441",
+        "emp_0417"
+      ],
+      "location": "Room 4B",
+      "related_project": null,
+      "status": "confirmed"
+    },
+    {
+      "event_id": "EV-08",
+      "title": "Engineering Daily Standup",
+      "start": "2026-03-18T09:30:00+05:30",
+      "end": "2026-03-18T09:45:00+05:30",
+      "organizer_emp_id": "emp_0441",
+      "attendee_emp_ids": [
+        "emp_0441",
+        "emp_0417",
+        "emp_0454"
+      ],
+      "location": "Teams",
+      "related_project": null,
+      "status": "confirmed"
+    },
+    {
+      "event_id": "EV-09",
+      "title": "Integration Testing Go/No-Go",
+      "start": "2026-03-18T14:00:00+05:30",
+      "end": "2026-03-18T15:00:00+05:30",
+      "organizer_emp_id": "emp_0821",
+      "attendee_emp_ids": [
+        "emp_0441",
+        "emp_0821",
+        "emp_0077",
+        "emp_0417"
+      ],
+      "location": "Lab 3",
+      "related_project": "PRJ-101",
+      "status": "confirmed"
+    },
+    {
+      "event_id": "EV-10",
+      "title": "Banking Upgrade Review",
+      "start": "2026-03-18T16:00:00+05:30",
+      "end": "2026-03-18T17:00:00+05:30",
+      "organizer_emp_id": "emp_0910",
+      "attendee_emp_ids": [
+        "emp_0441",
+        "emp_0910",
+        "emp_0607"
+      ],
+      "location": "Room 1C",
+      "related_project": "PRJ-104",
+      "status": "confirmed"
+    },
+    {
+      "event_id": "EV-11",
+      "title": "Engineering Daily Standup",
+      "start": "2026-03-19T09:30:00+05:30",
+      "end": "2026-03-19T09:45:00+05:30",
+      "organizer_emp_id": "emp_0441",
+      "attendee_emp_ids": [
+        "emp_0441",
+        "emp_0417",
+        "emp_0454"
+      ],
+      "location": "Teams",
+      "related_project": null,
+      "status": "confirmed"
+    },
+    {
+      "event_id": "EV-12",
+      "title": "Hackathon Milestone Check",
+      "start": "2026-03-19T10:00:00+05:30",
+      "end": "2026-03-19T10:30:00+05:30",
+      "organizer_emp_id": "emp_0441",
+      "attendee_emp_ids": [
+        "emp_0441",
+        "emp_0748"
+      ],
+      "location": "Room 4B",
+      "related_project": "PRJ-102",
+      "status": "confirmed"
+    },
+    {
+      "event_id": "EV-13",
+      "title": "Engineering Daily Standup",
+      "start": "2026-03-20T09:30:00+05:30",
+      "end": "2026-03-20T09:45:00+05:30",
+      "organizer_emp_id": "emp_0441",
+      "attendee_emp_ids": [
+        "emp_0441",
+        "emp_0417",
+        "emp_0454"
+      ],
+      "location": "Teams",
+      "related_project": null,
+      "status": "confirmed"
+    },
+    {
+      "event_id": "EV-14",
+      "title": "Team Retro",
+      "start": "2026-03-20T15:00:00+05:30",
+      "end": "2026-03-20T16:00:00+05:30",
+      "organizer_emp_id": "emp_0441",
+      "attendee_emp_ids": [
+        "emp_0441",
+        "emp_0417",
+        "emp_0454"
+      ],
+      "location": "Room 4B",
+      "related_project": null,
+      "status": "confirmed"
+    }
+  ]
+}

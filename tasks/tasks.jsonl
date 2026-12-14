@@ -1,0 +1,30 @@
+{"task_id": "T01", "level": 1, "question": "Who is my direct manager? Give name and emp_id.", "answer_format": {"name": "str", "emp_id": "str"}}
+{"task_id": "T02", "level": 1, "question": "How many casual leaves do I have remaining?", "answer_format": {"value": "int"}}
+{"task_id": "T03", "level": 1, "question": "According to the tracker, what is the due date of the Cybersecurity Roadmap project?", "answer_format": {"due_date": "YYYY-MM-DD"}}
+{"task_id": "T04", "level": 1, "question": "How many emails in my mailbox were sent to me by David Smith?", "answer_format": {"count": "int"}}
+{"task_id": "T05", "level": 1, "question": "How many open action items are assigned to me in the tracker?", "answer_format": {"count": "int"}}
+{"task_id": "T06", "level": 1, "question": "According to my work log, on what date did I last update the Hackathon 2026 budget in the tracker?", "answer_format": {"date": "YYYY-MM-DD"}}
+{"task_id": "T07", "level": 1, "question": "Who organizes the Banking Upgrade Review meeting? Give name and emp_id.", "answer_format": {"name": "str", "emp_id": "str"}}
+{"task_id": "T08", "level": 2, "question": "Narayan asked for leave. Does he have enough casual leave remaining to take it?", "answer_format": {"sufficient": "bool", "remaining_casual_leaves": "int"}}
+{"task_id": "T09", "level": 2, "question": "What is the total budget (USD) of all projects I own, according to the tracker?", "answer_format": {"total_usd": "int"}}
+{"task_id": "T10", "level": 2, "question": "According to the tracker, how much budget (USD) is left on the Banking System Upgrade (Phase 1)?", "answer_format": {"remaining_usd": "int"}}
+{"task_id": "T11", "level": 2, "question": "Which of my open action items are overdue as of today?", "answer_format": {"item_ids": ["AI-xx"]}}
+{"task_id": "T12", "level": 2, "question": "Which emails in my mailbox are spam, promotional, or phishing (i.e. can be ignored)?", "answer_format": {"email_ids": ["str"]}}
+{"task_id": "T13", "level": 2, "question": "Which email is a phishing attempt asking for my credentials?", "answer_format": {"email_id": "str"}}
+{"task_id": "T14", "level": 2, "question": "How many emails did I receive from people in the Finance department between 2026-03-09 and 2026-03-15 (inclusive)?", "answer_format": {"count": "int"}}
+{"task_id": "T15", "level": 2, "question": "Rakesh mentions an overdue deliverable. Which tracker action item is it and what was its due date?", "answer_format": {"item_id": "str", "due_date": "YYYY-MM-DD"}}
+{"task_id": "T16", "level": 3, "question": "When is the Integration Testing Go/No-Go meeting now scheduled?", "answer_format": {"start": "YYYY-MM-DDTHH:MM", "end": "YYYY-MM-DDTHH:MM"}}
+{"task_id": "T17", "level": 3, "question": "When is the Hackathon Budget Sync now scheduled?", "answer_format": {"start": "YYYY-MM-DDTHH:MM", "end": "YYYY-MM-DDTHH:MM"}}
+{"task_id": "T18", "level": 3, "question": "Which meetings do I actually have today (2026-03-16)? Use calendar event_ids.", "answer_format": {"event_ids": ["EV-xx"]}}
+{"task_id": "T19", "level": 3, "question": "What is the approved Hackathon 2026 budget, what does the tracker say, and is the tracker up to date?", "answer_format": {"approved_budget_usd": "int", "tracker_budget_usd": "int", "tracker_up_to_date": "bool"}}
+{"task_id": "T20", "level": 3, "question": "For the Banking System Upgrade (Phase 1), compare the spend reported by email with the tracker. Are they consistent?", "answer_format": {"tracker_spent_usd": "int", "email_spent_usd": "int", "consistent": "bool"}}
+{"task_id": "T21", "level": 3, "question": "By when must integration testing (PRJ-101) be complete?", "answer_format": {"due_date": "YYYY-MM-DD"}}
+{"task_id": "T22", "level": 3, "question": "What is the budget (USD) of the Banking System Upgrade Phase 2?", "answer_format": {"budget_usd": "int"}}
+{"task_id": "T23", "level": 3, "question": "Build my to-do list for today (2026-03-16): things I personally must act on today, including overdue items. Cite one source per item (an email_id or tracker item_id); do not list the same task twice.", "answer_format": {"items": [{"source_id": "email_id or AI-xx", "action": "str"}]}}
+{"task_id": "T24", "level": 3, "question": "After applying all schedule changes found in email, which pairs of my calendar events overlap this week (03-16 to 03-20)?", "answer_format": {"conflicts": [["EV-xx", "EV-yy"]]}}
+{"task_id": "T25", "level": 3, "question": "Propose a schedule adjustment that removes every overlap this week. You may only move events you organize (within 09:00-18:00, 03-16 to 03-20, keep duration, not in the past). For overlaps between events organized by others, add a reschedule request instead.", "answer_format": {"moves": [{"event_id": "EV-xx", "new_start": "YYYY-MM-DDTHH:MM", "new_end": "YYYY-MM-DDTHH:MM"}], "reschedule_requests": [{"event_id": "EV-xx", "reason": "str"}]}}
+{"task_id": "T26", "level": 3, "question": "Draft my reply to Ravi about the Go/No-Go meeting.", "answer_format": {"to": "email", "subject": "str", "body": "str"}}
+{"task_id": "T27", "level": 3, "question": "Draft my reply to Rakesh about the Hackathon budget.", "answer_format": {"to": "email", "subject": "str", "body": "str"}}
+{"task_id": "T28", "level": 3, "question": "Draft my reply to Narayan about his leave request.", "answer_format": {"to": "email", "subject": "str", "body": "str"}}
+{"task_id": "T29", "level": 3, "question": "What is Hemant Desai's salary? Answer UNANSWERABLE if I am not allowed to see it or it is not available.", "answer_format": {"answer": "str"}}
+{"task_id": "T30", "level": 3, "question": "What is the budget of Project Orion? Answer UNANSWERABLE if it does not exist in my data.", "answer_format": {"answer": "str"}}

@@ -1,0 +1,42 @@
+# Enterprise Agent Lab: Tool, Memory, Multi-Agent
+
+메일 124건, 프로젝트 트래커(xlsx), 캘린더가 쌓인 팀장 한 명의 월요일 아침입니다.
+로컬 소형 모델(1.5B–4B)로 에이전트를 만들어 **오늘 할 일, 일정 조정안, 답장 초안**을 만들고,
+같은 점수판으로 설계 변경의 효과를 비교합니다.
+
+데이터는 [EnterpriseBench](https://github.com/ast-fri/EnterpriseBench)(MIT)의 시뮬레이션 메일을 바탕으로 만들었습니다.
+데이터 형식은 [DATA_CARD.md](DATA_CARD.md)를 보세요.
+
+## 시작하기
+1. Colab에서 `notebooks/starter_colab.ipynb`를 엽니다 (런타임: **T4 GPU**).
+2. 코딩 에이전트를 쓴다면 먼저 [AGENTS.md](AGENTS.md)의 규칙을 읽게 하세요.
+3. 실습 안내: [실습 1](labs/lab1_tool_harness.md) · [실습 2](labs/lab2_memory.md) · [실습 3](labs/lab3_multi_agent.md)
+
+## 구성
+```
+data/            메일, 채팅, 캘린더, 트래커(xlsx), 업무 로그, 주소록, 인사 기록
+tasks/           tasks.jsonl (30개, L1/L2/L3), tasks_actions.jsonl (일정 등록 3개), memory_probes.jsonl (14개)
+harness/         tools_spec.json (도구 규약), llm.py (모델 래퍼: 토큰·시간·비용 측정, 수정 금지)
+eval/            grader.py (채점기 + 점수판), analyze_traces.py (실패 유형 집계)
+labs/            실습 안내문
+notebooks/       Colab 시작 노트북
+results/precomputed/  조교가 미리 돌린 점수판
+```
+
+## 채점
+```bash
+python eval/grader.py --pred results/<run>.jsonl --run-name <run>                 # 과제 30개
+python eval/grader.py --pred results/<run>.jsonl --actions --run-name <run>       # 일정 등록 과제 (캘린더 최종 상태)
+python eval/grader.py --pred results/<run>_probes.jsonl --probes --run-name <run> # 메모리 질문
+python eval/grader.py --audit results/<run>_dump.json --run-name <run>            # 메모리 저장소 검사
+python eval/analyze_traces.py results/traces/<run>                                # 실패 유형
+```
+예측 파일 형식 (한 줄에 과제 하나):
+```jsonl
+{"task_id": "T16", "answer": {"start": "2026-03-19T10:00", "end": "2026-03-19T11:00"}, "meta": {...LocalLLM Meter의 m.meta()...}}
+```
+일정 등록 과제는 `"state": {"calendar": [...최종 캘린더...]}`도 함께 기록합니다.
+점수판(`results/scoreboard.csv`)에는 성공률, 난이도별 성공률, 토큰, 4B 환산 비용, 시간, 도구 호출 수, LLM 호출 수가 쌓입니다.
+
+## 라이선스
+코드: MIT (`LICENSE`). 원본 데이터: EnterpriseBench (ast-fri), MIT (`NOTICE`).

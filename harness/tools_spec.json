@@ -1,0 +1,101 @@
+{
+  "_note": "Shared tool contract. Every architecture (single / manager-worker / pipeline) must expose the agent to these tools only, so tool_calls and tokens are comparable. Mutating tools act on an in-memory copy; data/ files are never modified.",
+  "tools": [
+    {
+      "name": "search_emails",
+      "description": "Search the mailbox. All filters optional and combined with AND. Returns newest first, without bodies.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {"type": "string", "description": "keywords matched against subject and body"},
+          "sender": {"type": "string", "description": "name, email or emp_id"},
+          "date_from": {"type": "string", "description": "YYYY-MM-DD inclusive"},
+          "date_to": {"type": "string", "description": "YYYY-MM-DD inclusive"},
+          "thread_id": {"type": "string"},
+          "limit": {"type": "integer", "default": 10, "maximum": 50}
+        }
+      },
+      "returns": "[{email_id, thread_id, date, sender_name, sender_email, subject, snippet(<=200 chars)}]"
+    },
+    {
+      "name": "read_email",
+      "description": "Full content of one email.",
+      "parameters": {"type": "object", "properties": {"email_id": {"type": "string"}}, "required": ["email_id"]},
+      "returns": "email object (see DATA_CARD)"
+    },
+    {
+      "name": "get_thread",
+      "description": "All emails of a thread in date order.",
+      "parameters": {"type": "object", "properties": {"thread_id": {"type": "string"}}, "required": ["thread_id"]},
+      "returns": "[email object]"
+    },
+    {
+      "name": "query_tracker",
+      "description": "Read rows from tracker.xlsx. filters = exact match per column.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "sheet": {"type": "string", "enum": ["Projects", "Action_Items"]},
+          "filters": {"type": "object", "additionalProperties": {"type": ["string", "number"]}},
+          "columns": {"type": "array", "items": {"type": "string"}}
+        },
+        "required": ["sheet"]
+      },
+      "returns": "[row dict]"
+    },
+    {
+      "name": "list_events",
+      "description": "Calendar events overlapping [date_from, date_to].",
+      "parameters": {
+        "type": "object",
+        "properties": {"date_from": {"type": "string"}, "date_to": {"type": "string"}},
+        "required": ["date_from", "date_to"]
+      },
+      "returns": "[event object]"
+    },
+    {
+      "name": "create_event",
+      "description": "Add an event to the (in-memory) calendar.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "title": {"type": "string"}, "start": {"type": "string"}, "end": {"type": "string"},
+          "attendee_emp_ids": {"type": "array", "items": {"type": "string"}}, "location": {"type": "string"}
+        },
+        "required": ["title", "start", "end"]
+      },
+      "returns": "{event_id}"
+    },
+    {
+      "name": "update_event",
+      "description": "Change time or status of an event in the (in-memory) calendar.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "event_id": {"type": "string"}, "start": {"type": "string"}, "end": {"type": "string"},
+          "status": {"type": "string", "enum": ["confirmed", "cancelled"]}
+        },
+        "required": ["event_id"]
+      },
+      "returns": "updated event object"
+    },
+    {
+      "name": "lookup_employee",
+      "description": "Directory entry by name or emp_id. HR fields (leave, salary, rating) only for self and direct reports.",
+      "parameters": {"type": "object", "properties": {"name": {"type": "string"}, "emp_id": {"type": "string"}}},
+      "returns": "{emp_id, name, email, department, level, reports_to, hr?: {...}}"
+    },
+    {
+      "name": "read_worklog",
+      "description": "My past actions (tracker updates, sent mail, calendar changes).",
+      "parameters": {"type": "object", "properties": {"date_from": {"type": "string"}, "date_to": {"type": "string"}}},
+      "returns": "[{timestamp, action, target, note}]"
+    },
+    {
+      "name": "final_answer",
+      "description": "Terminate the episode with an answer that follows the task's answer_format.",
+      "parameters": {"type": "object", "properties": {"answer": {"type": "object"}}, "required": ["answer"]},
+      "returns": "-"
+    }
+  ]
+}

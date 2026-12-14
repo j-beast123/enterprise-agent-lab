@@ -1,0 +1,8 @@
+{"timestamp": "2026-03-05T17:20:00+05:30", "actor_emp_id": "emp_0441", "action": "tracker_update", "target": "PRJ-102", "note": "Set Hackathon 2026 budget to USD 40,000 after Finance call"}
+{"timestamp": "2026-03-06T10:30:00+05:30", "actor_emp_id": "emp_0441", "action": "email_read", "target": "cc4b5d54-2e75-5cd9-bd4d-2c15e90a2925", "note": "Read Phase 2 kickoff note from Priyanka"}
+{"timestamp": "2026-03-09T18:00:00+05:30", "actor_emp_id": "emp_0441", "action": "tracker_update", "target": "PRJ-101", "note": "Updated spend to USD 41,250"}
+{"timestamp": "2026-03-11T09:05:00+05:30", "actor_emp_id": "emp_0441", "action": "calendar_accept", "target": "EV-06", "note": "Accepted Cybersecurity Roadmap Sync (Tue 15:00)"}
+{"timestamp": "2026-03-11T16:40:00+05:30", "actor_emp_id": "emp_0441", "action": "email_send", "target": "emp_0077", "note": "Sent integration test plan v1 to Hemant"}
+{"timestamp": "2026-03-12T11:15:00+05:30", "actor_emp_id": "emp_0441", "action": "calendar_create", "target": "EV-07", "note": "Scheduled 1:1 with Julian Carter (Tue 15:30)"}
+{"timestamp": "2026-03-13T10:00:00+05:30", "actor_emp_id": "emp_0441", "action": "tracker_update", "target": "AI-04", "note": "Marked hackathon judging panel as Done"}
+{"timestamp": "2026-03-13T18:30:00+05:30", "actor_emp_id": "emp_0441", "action": "calendar_create", "target": "EV-12", "note": "Scheduled Hackathon Milestone Check with Laura (Thu 10:00)"}

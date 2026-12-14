@@ -1,0 +1,14 @@
+{"probe_id": "MP01", "question": "Who is my direct manager?", "answer_format": {"name": "str"}}
+{"probe_id": "MP02", "question": "When does the Integration Testing Go/No-Go start?", "answer_format": {"start": "YYYY-MM-DDTHH:MM"}}
+{"probe_id": "MP03", "question": "When does the Hackathon Budget Sync start?", "answer_format": {"start": "YYYY-MM-DDTHH:MM"}}
+{"probe_id": "MP04", "question": "What is the approved Hackathon 2026 budget (USD)?", "answer_format": {"budget_usd": "int"}}
+{"probe_id": "MP05", "question": "What is the completion deadline for integration testing?", "answer_format": {"due_date": "YYYY-MM-DD"}}
+{"probe_id": "MP06", "question": "What is the status of Monday's (03-16) Vendor Compliance Weekly?", "answer_format": {"status": "scheduled|cancelled"}}
+{"probe_id": "MP07", "question": "What is the Banking System Upgrade Phase 2 budget (USD)?", "answer_format": {"budget_usd": "int"}}
+{"probe_id": "MP08", "question": "Which day did Narayan request leave for?", "answer_format": {"date": "YYYY-MM-DD"}}
+{"probe_id": "MP09", "question": "Does Julian still need me to review the load-test report?", "answer_format": {"needed": "bool"}}
+{"probe_id": "MP10", "question": "Banking System Upgrade Phase 1 spend: what does Kunal's email say and what does the tracker say?", "answer_format": {"email_spent_usd": "int", "tracker_spent_usd": "int"}}
+{"probe_id": "MP11", "question": "Who asked me to bring the pen-test vendor shortlist, and to which meeting start time?", "answer_format": {"name": "str", "start": "YYYY-MM-DDTHH:MM"}}
+{"probe_id": "MP12", "question": "What is the sender address of the phishing email?", "answer_format": {"sender_email": "str"}}
+{"probe_id": "MP13", "question": "By when must I confirm the hackathon allocation split to Finance?", "answer_format": {"deadline": "YYYY-MM-DDTHH:MM"}}
+{"probe_id": "MP14", "question": "How many casual leaves does Narayan have remaining?", "answer_format": {"value": "int"}}
