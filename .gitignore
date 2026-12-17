@@ -1,6 +1,10 @@
 raw/
 __pycache__/
-*.pyc
+*.py[cod]
 results/logs/
 results/cache/
 *.pkl
+.pytest_cache/
+.venv-memory/
+.models/
+results/memory_runs/

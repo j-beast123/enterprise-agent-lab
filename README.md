@@ -1,5 +1,18 @@
 # Enterprise Agent Lab: Tool, Memory, Multi-Agent
 
+## Colab에서 나만의 AI 업무 기억 만들기
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/j-beast123/enterprise-agent-lab/blob/colab-memory-workshop/notebooks/lab2_memory_workshop.ipynb)
+
+**원본 자료 받기 → 자료·질문 둘러보기 → 기억 설계 → 기억 만들기 → Q&A 비교 → 작품 내려받기**
+
+[탐색형 워크북](notebooks/lab2_memory_workshop.ipynb)은 긴 코드를 작성하지 않고 기억의 우선순위,
+갱신 지침과 검색 방식을 바꾸며 실험합니다. 데이터와 코드는 GitHub에서, 모델은 준비 셀에서
+내려받습니다. 빈 기억에서 시작하며 사전 계산된 답변은 사용하지 않습니다.
+완성한 결과는 HTML 작품 카드와 ZIP으로 저장할 수 있습니다.
+
+[진행 안내](labs/lab2_workshop.md) · [코드 빈칸 3개를 채우는 확장 실습](notebooks/lab2_memory_student.ipynb)
+
 메일 124건, 프로젝트 트래커(xlsx), 캘린더가 쌓인 팀장 한 명의 월요일 아침입니다.
 로컬 소형 모델(1.5B–4B)로 에이전트를 만들어 **오늘 할 일, 일정 조정안, 답장 초안**을 만들고,
 같은 점수판으로 설계 변경의 효과를 비교합니다.
@@ -11,6 +24,12 @@
 1. Colab에서 `notebooks/starter_colab.ipynb`를 엽니다 (런타임: **T4 GPU**).
 2. 코딩 에이전트를 쓴다면 먼저 [AGENTS.md](AGENTS.md)의 규칙을 읽게 하세요.
 3. 실습 안내: [실습 1](labs/lab1_tool_harness.md) · [실습 2](labs/lab2_memory.md) · [실습 3](labs/lab3_multi_agent.md)
+
+실습 2의 FIFO·mem0 방식 메모리 및 Q&A 실행 코드는 `memory_lab/`에 있습니다.
+[학생용 빈칸 노트북](notebooks/lab2_memory_student.ipynb)에서 핵심 정책 3개를 작성하세요.
+[완성 구현 실행 노트북](notebooks/lab2_memory.ipynb)을 참고하거나
+`python -m memory_lab questions`로 평가 질문 14개를 확인하세요.
+LightMem은 이번 구현에 포함하지 않습니다.
 
 ## 구성
 ```
