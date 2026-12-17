@@ -359,6 +359,10 @@ class FactMemory(BaseMemory):
             self.history.append({"op": kind, "source_id": item["source_id"], "before": before,
                                  "after": copy.deepcopy(new)})
 
+    def _process_part(self, record, original):
+        """노트북에서 보여줄 핵심 흐름. 분할·재시도·계측은 ingest가 담당한다."""
+        self._apply(self._extract(record), original)
+
     def ingest(self, items):
         for item in items:
             if item["source_id"] in self.seen:
@@ -371,7 +375,7 @@ class FactMemory(BaseMemory):
                 if key in self.seen:
                     continue
                 try:
-                    self._apply(self._extract(dict(item, text=part)), item)
+                    self._process_part(dict(item, text=part), item)
                     self.seen.add(key)
                 except (ModelResponseError, BudgetError) as exc:
                     success = False
